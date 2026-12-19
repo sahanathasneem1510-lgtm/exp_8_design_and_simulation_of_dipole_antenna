@@ -90,8 +90,9 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Observations
 
-<img width="1600" height="899" alt="WhatsApp Image 2026-09-07 at 13 33 42 (1)" src="https://github.com/user-attachments/assets/73b9755a-d8ed-432a-ac8c-89bed092f4df" />
-<img width="1600" height="899" alt="WhatsApp Image 2026-09-07 at 13 33 42 (2)" src="https://github.com/user-attachments/assets/8721fe6b-e260-4abd-a979-0611c371f488" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/d3ed612c-1b4c-42a2-9f95-d5c0a48981eb" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/65a4a20d-51af-44d1-91cc-748f1b3e51e2" />
+
 
 
 
@@ -103,11 +104,6 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 * VSWR vs frequency
 <img width="1600" height="899" alt="WhatsApp Image 2026-09-07 at 13 33 42 (4)" src="https://github.com/user-attachments/assets/c0ea32ae-add0-4925-8fb1-fede51a7cdbd" />
-
-* 2-D E-plane and H-plane radiation patterns
-
-
-<img width="1623" height="666" alt="Screenshot 2026-09-13 093541" src="https://github.com/user-attachments/assets/a5e1f18e-996a-47b7-bcef-11dd12605305" />
 
 
 ---
